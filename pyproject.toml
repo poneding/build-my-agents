@@ -9,7 +9,12 @@ dependencies = [
     "dotenv>=0.9.9",
     "langchain>=1.0.3",
     "langchain-openai>=1.0.1",
+<<<<<<< Updated upstream
     "langgraph>=1.0.2",
+=======
+    "langgraph>=1.0.1",
+    "rich>=14.2.0",
+>>>>>>> Stashed changes
 ]
 
 [[tool.uv.index]]

@@ -1,7 +1,7 @@
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
 
-from model import model
+from model import langchain_model
 
 
 def get_weather(city: str) -> str:
@@ -13,7 +13,7 @@ def get_weather(city: str) -> str:
 checkpointer = InMemorySaver()
 
 agent = create_agent(
-    model,
+    langchain_model,
     tools=[get_weather],
     system_prompt="You're a helpful assistant.",
     # temperature=0,
